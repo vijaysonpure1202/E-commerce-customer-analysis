@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+101,Laptop,Electronics,55000
+102,Smartphone,Electronics,25000
+103,Headphones,Electronics,3000
+104,Running Shoes,Fashion,2500
+105,T-Shirt,Fashion,1200
+106,Jeans,Fashion,2200
+107,Backpack,Accessories,1800
+108,Watch,Accessories,4500
+109,Coffee Maker,Home Appliances,6500
+110,Mixer Grinder,Home Appliances,5500
